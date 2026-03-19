@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Asfakur Rahman | Portfolio</title>
+  <link rel="stylesheet" href="./style.css">
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+</head>
+
+<body class="m-0 p-0 font-sans bg-[#0F172A] text-white scroll-smooth">
+
+<!-- Navbar start here -->
+  <nav class=" fixed top-0 w-full h-[70px] bg-[#0f172a] flex items-center justify-between px-4 md:px-10 lg:px-[100px] z-[1000] border-b-2 border-[#1e2d33]">
+    <!-- Logo -->
+    <img src="./assests/AR logo.png" class="h-[40px] cursor-pointer" alt="logo">
+    <!-- Menu button -->
+    <ul class="hidden md:flex gap-10">
+      <li><a href="#About" class="nav-link">About</a></li>
+      <li><a href="#Education" class="nav-link">Education</a></li>
+      <li><a href="#Skills" class="nav-link">Skills</a></li>
+      <li><a href="#Contact" class="nav-link">Contact</a></li>
+    </ul>
+    <!-- CV Button -->
+    <button class="hidden md:block rounded-full px-6 py-2 border-2 border-[#e3f4fc] font-semibold transition-all duration-500 hover:bg-white hover:text-[#0f172a]">
+      Download CV
+    </button>
+    <!-- Menu icon -->
+    <div id="menu-btn" class="md:hidden text-3xl cursor-pointer">
+      ☰
+    </div>
+  </nav>
+<!-- Navbar end here -->
+
+<!-- About Section Start here -->
+<section id="About" class="min-h-screen bg-slate-900 text-white flex items-center px-5 md:px-20 py-20">
+  <div class="max-w-6xl mx-auto w-full grid md:grid-cols-2 gap-12 items-center">
+    <!-- Text descriptions -->
+    <div class="space-y-6">
+      <h2 class="text-3xl md:text-5xl leading-tight font-family-global font-bold">
+        Hi, I'm Asfakur Rahman
+      </h2>
+      <h3 class="text-xl md:text-2xl text-blue-400 font-semibold">
+        Aspiring Web Developer | Tech Enthusiast | Code-driven and curiosity-fueled.
+      </h3>
+      <p class="text-gray-300 text-sm md:text-base leading-relaxed">
+        Hi, I'm <span class="text-white font-semibold">Asfakur Rahman</span>, I am a dedicated web programming student, with a passion for creating intuitive and efficient web applications. My goal is to leverage my knowledge and enthusiasm for technology to contribute to innovative projects and grow as a professional in the tech industry. Currently, I'm exploring more advanced concepts and diving into the world of cybersecurity.
+      </p>
+      <p class="text-gray-400 text-sm md:text-base">
+        I enjoy solving problems, learning new technologies, and turning ideas into real-world projects.
+      </p>
+      <!-- Button -->
+      <div>
+        <a href="#contact" 
+           class="inline-block px-6 py-3 bg-blue-500 hover:bg-blue-600 rounded-full 
+                  text-white text-sm md:text-base font-medium 
+                  transition duration-300 shadow-lg hover:shadow-blue-500/30">
+          Contact Me
+        </a>
+      </div>
+    </div>
+    <!-- Profile Image -->
+    <div class="flex justify-center md:justify-end">
+      <div class="relative group">
+        <!-- Glow Effect -->
+        <div class="absolute inset-0 rounded-2xl blur-2xl opacity-30 
+                    bg-blue-500 group-hover:opacity-60 transition duration-500"></div>
+        <!-- Image -->
+        <img src="./assests/IMG-20250919-WA0126.jpg" 
+             alt="Profile"
+             class="relative w-64 h-64 md:w-80 md:h-80 object-cover rounded-2xl 
+                    border-4 border-slate-700 
+                    transform transition duration-500 
+                    group-hover:scale-105 group-hover:rotate-1 shadow-xl">
+        <!-- Floating Border Effect -->
+        <div class="absolute inset-0 border-2 border-blue-500 rounded-2xl 
+                    scale-105 opacity-0 group-hover:opacity-100 
+                    transition duration-500"></div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- About Section end here -->
+
+<!-- Education Section start here -->
+<section id="Education" class="min-h-screen bg-slate-900 text-white py-16 px-5 md:px-20">
+  <!-- Title -->
+  <div class="text-center mb-12">
+    <h2 class="text-3xl md:text-4xl font-bold mb-3">My Education</h2>
+    <p class="text-gray-400">My academic journey so far</p>
+  </div>
+  <!-- Timeline Container -->
+  <div class="relative border-l-2 border-gray-700 space-y-10">
+
+    <!-- Item 1 -->
+ <div class="group relative pl-8">
+      <span class="absolute left-[-9px] top-2 w-4 h-4 bg-blue-500 rounded-full group-hover:scale-125 transition duration-300"></span>
+      <div class="bg-slate-800 p-5 rounded-xl shadow-lg 
+                  transform transition duration-500 
+                  hover:-translate-y-2 hover:shadow-blue-500/30">
+        <h3 class="text-xl font-semibold">MA in Hadith and Islamic Studies</h3>
+        <p class="text-gray-400 text-sm">2023 - Present</p>
+        <p class="mt-2 text-gray-300">
+          Currently pursuing a Master's degree with focus on Hadith and Islamic studies.
+        </p>
+      </div>
+    </div>
+    <!-- Item 2 -->
+    <div class="group relative pl-8">
+      <span class="absolute left-[-9px] top-2 w-4 h-4 bg-blue-500 rounded-full group-hover:scale-125 transition duration-300"></span>
+      <div class="bg-slate-800 p-5 rounded-xl shadow-lg 
+                  transform transition duration-500 
+                  hover:-translate-y-2 hover:shadow-blue-500/30">
+        <h3 class="text-xl font-semibold">Bachelor of  Islamic Studies and Theology</h3>
+        <p class="text-gray-400 text-sm">2018 - 2022</p>
+        <p class="mt-2 text-gray-300">
+          Completed BA with focus on Islamic studies and Theology background.
+        </p>
+      </div>
+    </div>
+    <!-- Item 3 -->
+    <div class="group relative pl-8">
+      <span class="absolute left-[-9px] top-2 w-4 h-4 bg-blue-500 rounded-full group-hover:scale-125 transition duration-300"></span>
+
+      <div class="bg-slate-800 p-5 rounded-xl shadow-lg 
+                  transform transition duration-500 
+                  hover:-translate-y-2 hover:shadow-blue-500/30">
+
+        <h3 class="text-xl font-semibold">Higher Secondary Certificate (HSC)</h3>
+        <p class="text-gray-400 text-sm">2016 - 2017</p>
+        <p class="mt-2 text-gray-300">
+          Completed HSC with focus on general background.
+        </p>
+      </div>
+    </div>
+    <!-- Item 4 -->
+    <div class="group relative pl-8">
+      <span class="absolute left-[-9px] top-2 w-4 h-4 bg-blue-500 rounded-full group-hover:scale-125 transition duration-300"></span>
+
+      <div class="bg-slate-800 p-5 rounded-xl shadow-lg 
+                  transform transition duration-500 
+                  hover:-translate-y-2 hover:shadow-blue-500/30">
+
+        <h3 class="text-xl font-semibold">Secondary School Certificate (SSC)</h3>
+        <p class="text-gray-400 text-sm">2014 - 2015</p>
+        <p class="mt-2 text-gray-300">
+          Completed SSC with strong academic performance.
+        </p>
+      </div>
+    </div>
+
+  </div>
+</section>
+<!-- Education Section end here -->
+
+<!-- Skills Section start here -->
+<section id="Skills" class="min-h-screen bg-slate-900 text-white py-16 px-4 md:px-10" alt ="Skills">
+  <!-- Title -->
+  <h2 class="text-3xl md:text-4xl font-bold text-center mb-12">
+    What I Know
+  </h2>
+  <!-- Container -->
+  <div class="flex flex-wrap justify-center gap-8">
+    <!-- Card 1-->
+    <div class="w-full sm:w-[45%] md:w-[30%] lg:w-[22%] 
+                bg-white/5 backdrop-blur-lg border border-white/10 
+                rounded-2xl p-6 text-center 
+                hover:scale-105 hover:bg-white/10 transition duration-300">
+      <img class="w-16 h-16 mx-auto mb-4" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML">
+      <h3 class="text-xl font-semibold mb-2">HTML</h3>
+      <p class="text-gray-400 text-sm">Building structured, semantic and SEO-friendly web layouts.</p>
+    </div>
+    <!-- Card 2 -->
+    <div class="w-full sm:w-[45%] md:w-[30%] lg:w-[22%] bg-white/5 backdrop-blur-lg border border-white/10 rounded-2xl p-6 text-center hover:scale-105 hover:bg-white/10 transition duration-300">
+      <img class="w-16 h-16 mx-auto mb-4" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS">
+      <h3 class="text-xl font-semibold mb-2">CSS</h3>
+      <p class="text-gray-400 text-sm">Modern responsive design, animations and layouts.</p>
+    </div>
+    <!-- Card 3 -->
+   <div class="w-full sm:w-[45%] md:w-[30%] lg:w-[22%] bg-white/5 backdrop-blur-lg border border-white/10 rounded-2xl p-6 text-center hover:scale-105 hover:bg-white/10 transition duration-300">
+      <img class="w-16 h-16 mx-auto mb-4" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" alt="Tailwind CSS">
+      <h3 class="text-xl font-semibold mb-2">Tailwind CSS</h3>
+      <p class="text-gray-400 text-sm">Utility-first CSS framework for rapid UI development.</p>
+    </div>
+    <!-- Card 4 -->
+    <div class="w-full sm:w-[45%] md:w-[30%] lg:w-[22%] bg-white/5 backdrop-blur-lg border border-white/10 rounded-2xl p-6 text-center hover:scale-105 hover:bg-white/10 transition duration-300">
+      <img class="w-16 h-16 mx-auto mb-4" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript">
+      <h3 class="text-xl font-semibold mb-2">JavaScript</h3>
+      <p class="text-gray-400 text-sm">Dynamic, interactive and logic-driven web experiences.</p>
+    </div>
+    <!-- Card 5 -->
+    <div class="w-full sm:w-[45%] md:w-[30%] lg:w-[22%] bg-white/5 backdrop-blur-lg border border-white/10 rounded-2xl p-6 text-center hover:scale-105 hover:bg-white/10 transition duration-300">
+      <img class="w-16 h-16 mx-auto mb-4" 
+     src="https://cdn-icons-png.flaticon.com/512/4712/4712035.png" 
+     alt="Artificial Intelligence">
+      <h3 class="text-xl font-semibold mb-2">Artificial Intelligence</h3>
+      <p class="text-gray-400 text-sm">Building intelligent systems with machine learning and deep learning.</p>
+    </div>
+  </div>
+</section>
+<!-- Skills Section end here -->
+
+<!-- Currently learning Section start here -->
+ <section id="current-learnings" class="min-h-screen bg-slate-900 text-white py-16 px-4 md:px-10">
+  <!-- Title -->
+  <h2 class="text-3xl md:text-4xl font-bold text-center mb-12">
+    Currently Learning
+  </h2>
+  <!-- Container -->
+  <div class="flex flex-wrap justify-center gap-8">
+    <!-- Card 1: React -->
+    <div class="w-full sm:w-[45%] md:w-[30%] lg:w-[22%] 
+                bg-white/5 backdrop-blur-lg border border-white/10 
+                rounded-2xl p-6 text-center 
+                hover:scale-105 hover:bg-white/10 transition duration-300">
+      <img class="w-16 h-16 mx-auto mb-4" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React">
+      <h3 class="text-xl font-semibold mb-2">React</h3>
+      <p class="text-gray-400 text-sm">Building dynamic, component-based user interfaces.</p>
+    </div>
+    <!-- Card 2: Node.js -->
+    <div class="w-full sm:w-[45%] md:w-[30%] lg:w-[22%] 
+                bg-white/5 backdrop-blur-lg border border-white/10 
+                rounded-2xl p-6 text-center 
+                hover:scale-105 hover:bg-white/10 transition duration-300">
+      <img class="w-16 h-16 mx-auto mb-4" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="Node.js">
+      <h3 class="text-xl font-semibold mb-2">Node.js</h3>
+      <p class="text-gray-400 text-sm">Server-side JavaScript runtime for building scalable applications.</p>
+    </div>
+    <!-- Card 3: MongoDB -->
+    <div class="w-full sm:w-[45%] md:w-[30%] lg:w-[22%] 
+                bg-white/5 backdrop-blur-lg border border-white/10 
+                rounded-2xl p-6 text-center 
+                hover:scale-105 hover:bg-white/10 transition duration-300">
+      <img class="w-16 h-16 mx-auto mb-4" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" alt="MongoDB">
+      <h3 class="text-xl font-semibold mb-2">MongoDB</h3>
+      <p class="text-gray-400 text-sm">NoSQL database for handling large volumes of unstructured data.</p>
+    </div>
+    <!-- Card 4: Firebase -->
+    <div class="w-full sm:w-[45%] md:w-[30%] lg:w-[22%] 
+                bg-white/5 backdrop-blur-lg border border-white/10 
+                rounded-2xl p-6 text-center 
+                hover:scale-105 hover:bg-white/10 transition duration-300">
+      <img class="w-16 h-16 mx-auto mb-4" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" alt="Firebase">
+      <h3 class="text-xl font-semibold mb-2">Firebase</h3>
+      <p class="text-gray-400 text-sm">Authentication, database, and hosting solutions.</p>
+    </div>
+    <!-- Card 5: Next.js -->
+    <div class="w-full sm:w-[45%] md:w-[30%] lg:w-[22%] 
+                bg-white/5 backdrop-blur-lg border border-white/10 
+                rounded-2xl p-6 text-center 
+                hover:scale-105 hover:bg-white/10 transition duration-300">
+      <img class="w-16 h-16 mx-auto mb-4" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" alt="Next.js">
+      <h3 class="text-xl font-semibold mb-2">Next.js</h3>
+      <p class="text-gray-400 text-sm">Server-side rendering and optimized React applications.</p>
+    </div>
+  </div>
+</section>
+<!-- Currently learning Section end here -->
+
+<!-- Contact Section start here -->
+  <section id="Contact" class="bg-[#020617] text-white py-12 md:py-16 px-[5%] md:px-[10%]" alt ="Contact">
+
+  <!-- Title -->
+  <h2 class="text-3xl md:text-4xl font-semibold text-center mb-10">
+    Contact Me
+  </h2>
+  <!-- Container -->
+  <div class="grid grid-cols-1 md:grid-cols-2 gap-10 items-center">
+
+    <!-- Left Info -->
+    <div class="space-y-4 text-center md:text-left">
+      <h3 class="text-xl md:text-2xl font-semibold">Let’s Talk 👋</h3>
+      <p class="text-[#cbd5f5]">
+        Feel free to contact me for any query, collaboration or just to say hi!
+      </p>
+
+      <p>Email: <span class="text-sky-400">asfakurrahman100@gmail.com</span></p>
+      <p>Phone: <span class="text-sky-400">+8801872015245</span></p>
+      <p>Location: <span class="text-sky-400">Chittagong, Bangladesh</span></p>
+    </div>
+
+    <!-- Right Form -->
+    <form class="space-y-4">
+      <input type="text" placeholder="Your Name"
+        class="w-full p-3 rounded-lg bg-[#0f172a] border border-[#1e293b] focus:outline-none focus:border-sky-400">
+
+      <input type="email" placeholder="Your Email"
+        class="w-full p-3 rounded-lg bg-[#0f172a] border border-[#1e293b] focus:outline-none focus:border-sky-400">
+
+      <textarea rows="4" placeholder="Your Message"
+        class="w-full p-3 rounded-lg bg-[#0f172a] border border-[#1e293b] focus:outline-none focus:border-sky-400"></textarea>
+
+      <button type="submit"
+        class="w-full md:w-auto px-6 py-2 rounded-full border-2 border-[#e3f4fc] font-semibold transition hover:bg-white hover:text-[#0f172a]">
+        Send Message
+      </button>
+    </form>
+  </div>
+</section>
+<!-- Contact Section end here -->
+
+<!-- Footer section start here -->
+<footer class="bg-gray-900 text-white py-8">
+  <div class="container mx-auto text-center">
+    <div class="flex justify-center space-x-6 text-2xl">
+      <a rel="noopener noreferrer" href="https://facebook.com" target="_blank" class="hover:text-blue-600" title="Visit our Facebook page">
+        <i class="fab fa-facebook"></i>
+      </a>
+      <a rel="noopener noreferrer" href="https://linkedin.com" target="_blank" class="hover:text-blue-500" title="Visit our LinkedIn page">
+        <i class="fab fa-linkedin"></i>
+      </a>
+      <a rel="noopener noreferrer" href="https://twitter.com" target="_blank" class="hover:text-blue-400" title="Visit our Twitter page">
+        <i class="fab fa-twitter"></i>
+      </a>
+      <a rel="noopener noreferrer" href="https://instagram.com" target="_blank" class="hover:text-pink-500" title="Visit our Instagram page">
+        <i class="fab fa-instagram"></i>
+      </a>
+    </div>
+    <p class="mt-3 text-gray-300 text-lg">&copy; 2026 Asfakur Rahman. All rights reserved.</p>
+  </div>
+</footer>
+<!-- Footer section end here -->
+ 
+</body>
+</html>
